@@ -1,0 +1,478 @@
+/* =======================
+   Global Styles
+======================= */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* =======================
+   Header Bild
+======================= */
+.w3-display-container img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+}
+
+/* =======================
+   Team Section - Fixed Circle
+======================= */
+#team .w3-quarter {
+    text-align: center;
+}
+
+#team .w3-quarter img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0 auto 15px auto;
+    display: block;
+    transition: all 0.3s ease;
+}
+
+/* =======================
+   Social Buttons Footer
+======================= */
+footer .w3-button {
+    border-radius: 8px;
+    margin: 4px;
+    color: #fff;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+footer .w3-button:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+
+.social-facebook  { background-color: #1877F2; }
+.social-twitter   { background-color: #1DA1F2; }
+.social-youtube   { background-color: #FF0000; }
+.social-instagram { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
+.social-linkedin  { background-color: #0077B5; }
+
+/* =======================
+   Work Row
+======================= */
+#work {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#work > .w3-quarter {
+    flex: 1 1 calc(25% - 20px);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Erste Karte = Our Work Box */
+#work > .w3-quarter:first-child .w3-card {
+    background: transparent !important;
+    box-shadow: none !important;
+    padding: 0;
+    color: white !important;
+}
+
+/* Alle Cards gleich hoch */
+.w3-card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.w3-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Inhalt der Cards */
+.w3-container {
+    flex: 1;
+    padding: 16px;
+}
+
+/* =======================
+   Work Video Section
+======================= */
+#work-video {
+    text-align: center;
+    padding: 64px 20px;
+}
+
+.work-video {
+    width: 90%;
+    max-width: 1000px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    margin: 0 auto 20px auto;
+    display: block;
+}
+
+/* Video Titel & Beschreibung */
+#work-video h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+#work-video p {
+    font-size: 1.1em;
+    color: #333;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* =======================
+   Pricing Section
+======================= */
+#pricing .w3-third {
+    display: flex;
+    flex-direction: column;
+}
+
+/* =======================
+   Navbar Logo
+======================= */
+.w3-bar img {
+    height: 40px;
+    vertical-align: middle;
+}
+
+/* =======================
+   Impressum Section - Collapsible
+======================= */
+#impressum {
+    background-color: #000 !important;
+    color: white;
+    padding: 20px;
+}
+
+/* Impressum Toggle Button */
+.impressum-toggle {
+    width: auto;
+    max-width: 300px;
+    margin: 0 auto;
+    display: block;
+    background-color: #333;
+    color: white;
+    border: 1px solid #555;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    text-align: center;
+    position: relative;
+}
+
+.impressum-toggle:hover {
+    background-color: #444;
+    border-color: #666;
+    transform: translateY(-2px);
+}
+
+.impressum-toggle i {
+    margin-left: 10px;
+    transition: transform 0.3s ease;
+}
+
+.impressum-toggle.active i {
+    transform: rotate(180deg);
+}
+
+/* Impressum Content - Initially Hidden */
+.impressum-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+    padding: 0 20px;
+}
+
+.impressum-content.active {
+    max-height: 1000px;
+    padding: 40px 20px 20px 20px;
+}
+
+#impressum h2 {
+    color: white;
+    font-size: 2em;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#impressum h3 {
+    color: #1da1f2;
+    font-size: 1.4em;
+    margin-bottom: 15px;
+    margin-top: 20px;
+}
+
+#impressum p {
+    color: white;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+#impressum .w3-text-teal {
+    color: #1da1f2 !important;
+    margin-right: 8px;
+}
+
+/* Impressum Layout */
+#impressum .w3-row {
+    margin-top: 30px;
+}
+
+#impressum .w3-col {
+    padding: 0 15px;
+}
+
+/* Impressum Footer Text */
+#impressum .w3-container[style*="margin-top"] {
+    margin-top: 30px !important;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+}
+
+#impressum .w3-container[style*="margin-top"] p {
+    font-size: 0.9em;
+    color: #ccc;
+    margin-bottom: 10px;
+}
+
+/* =======================
+   Responsive für Impressum
+======================= */
+@media screen and (max-width: 768px) {
+    #impressum .w3-col {
+        width: 100% !important;
+        margin-bottom: 20px;
+        padding: 0 10px;
+    }
+
+    #impressum h2 {
+        font-size: 1.6em;
+    }
+
+    #impressum h3 {
+        font-size: 1.2em;
+    }
+}
+
+/* ======= Footer Buttons wie Impressum-Button ======= */
+#footerButtons {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 9999;
+}
+
+#footerButtons .button {
+    width: auto;
+    max-width: 300px;
+    padding: 15px 30px;
+    background-color: #333;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 8px;
+    font-size: 1.1em;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+#footerButtons .button:hover {
+    background-color: #444;
+    border-color: #666;
+    transform: translateY(-2px);
+}
+
+#footerButtons .button i {
+    margin-left: 10px;
+    transition: transform 0.3s ease;
+}
+
+#footerButtons .button.active i {
+    transform: rotate(180deg);
+}
+
+/* ======= Back to Top, DarkMode, Chat Button (Floating) ======= */
+#backToTop, #darkModeToggle, #chatButton {
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    z-index: 9999;
+}
+
+#backToTop:hover, #darkModeToggle:hover, #chatButton:hover {
+    transform: translateY(-2px);
+}
+
+/* =======================
+   Dark Mode Styles
+======================= */
+.dark-mode {
+    background-color: #121212 !important;
+    color: #eee !important;
+}
+
+.dark-mode .w3-card,
+.dark-mode .w3-bar,
+.dark-mode .w3-sidebar,
+.dark-mode .w3-dropdown-content,
+.dark-mode #impressum,
+.dark-mode #work-video,
+.dark-mode #work,
+.dark-mode #pricing,
+.dark-mode footer,
+.dark-mode #footerButtons .button,
+.dark-mode #backToTop,
+.dark-mode #darkModeToggle,
+.dark-mode #chatButton {
+    background-color: #1e1e1e !important;
+    color: #eee !important;
+    border-color: #555 !important;
+}
+
+.dark-mode a,
+.dark-mode p,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode .w3-text-teal {
+    color: #eee !important;
+}
+
+.dark-mode input::placeholder,
+.dark-mode textarea::placeholder {
+    color: #aaa !important;
+}
+
+.dark-mode #footerButtons .button:hover,
+.dark-mode #backToTop:hover,
+.dark-mode #darkModeToggle:hover,
+.dark-mode #chatButton:hover {
+    background-color: #444 !important;
+    border-color: #666 !important;
+}
+
+/* =======================
+   Responsive Styles
+======================= */
+@media screen and (max-width: 992px) {
+    #work > .w3-quarter {
+        flex: 1 1 calc(50% - 20px);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #team .w3-quarter {
+        width: 100% !important;
+        margin-bottom: 20px;
+    }
+
+    #pricing .w3-third {
+        width: 100% !important;
+        margin-bottom: 20px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .w3-display-container img {
+        max-height: 250px;
+    }
+
+    #team .w3-quarter img {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .work-video {
+        width: 95%;
+    }
+
+    #work > .w3-quarter {
+        flex: 1 1 100%;
+    }
+
+    .w3-bar img {
+        height: 30px !important;
+    }
+}
+
+/* =======================
+   Contact Section - Improved Readability
+======================= */
+#contact {
+    background-color: #fff !important;
+    color: #000 !important;           /* Jetzt richtig schwarz (#000) */
+}
+
+#contact h3,
+#contact h4,
+#contact p,
+#contact label,
+#contact span {
+    color: #000 !important;           /* Alle Textelemente schwarz */
+    font-weight: 500;                 /* Etwas dickere Schrift */
+}
+
+#contact input,
+#contact textarea,
+#contact select {
+    background-color: #fff !important;
+    color: #000 !important;           /* Eingabetext schwarz */
+    border: 1px solid #333 !important;
+    padding: 12px;
+    border-radius: 4px;
+}
+
+#contact input::placeholder,
+#contact textarea::placeholder {
+    color: #444 !important;           /* Dunklerer Placeholder */
+    opacity: 0.8;
+}
+
+#contact button {
+    background-color: #000 !important; /* Button mit schwarzem Hintergrund */
+    color: #fff !important;           /* Weißer Text auf Button */
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+#contact button:hover {
+    background-color: #333 !important; /* Dunkler Grauton beim Hover */
+}
+
+/* Checkbox-Label besser lesbar */
+#contact [type="checkbox"] + label {
+    color: #000 !important;
+    font-weight: 500;
+}
